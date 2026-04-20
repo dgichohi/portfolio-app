@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Portfolio App</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header py-4">
+        <div class="container">
+            <div>
+                <h1 class="mb-1">Fitness Guide App</h1>
+                <p class="mb-0">Explore simple exercise habits, workout ideas, and recovery tips for a healthier lifestyle.</p>
+            </div>
+        </div>
+    </header>
+
+    <main id="mainContent" class="container-fluid py-4">
+        <div class="row">
+            <div class="col-12 col-md-3 button-container bg-light p-4">
+                <h3 class="h4 mb-4">Fitness goals: </h3>
+
+                <button type="button" class="btn energy-btn text-white d-block mb-4 w-100" data-bs-toggle="modal"
+                    data-bs-target="#reflectionsModal">
+                    Reflections
+                </button>
+
+                <button class="btn btn-md fitness-btn d-block mb-4" data-bs-container="body" data-bs-toggle="popover"
+                    data-bs-placement="right" title="Stay Hydrated"
+                    data-bs-content="Drinking water before, during, and after exercising will help your body perform and recover much faster!">
+                    <span><i class="bi bi-cup-straw"></i></span>
+                    <span style="margin-left: 10px">Hydration</span>
+                </button>
+ 
+                <button class="btn btn-md fitness-btn d-block mb-4" data-bs-container="body" data-bs-toggle="popover"
+                    data-bs-placement="right" title="Strength Building"
+                    data-bs-content="Strength training will improve muscle mass, metabolism, and better joint health.">
+                    <span><i class="bi bi-graph-up"></i></span>
+                    <span style="margin-left: 10px">Strength</span>
+                </button>
+
+                <button class="btn btn-md fitness-btn d-block mb-4" data-bs-container="body" data-bs-toggle="popover"
+                    data-bs-placement="right" title="Higher Endurance"
+                    data-bs-content="Cardio training helps strengthen the heart, lungs, and lowers chances for diseases.">
+                    <span><i class="bi bi-heart-pulse-fill"></i></span>
+                    <span style="margin-left: 10px">Cardio</span>
+                </button>
+
+                <button class="btn btn-md fitness-btn d-block mb-4" data-bs-container="body" data-bs-toggle="popover"
+                    data-bs-placement="right" title="Flexibility"
+                    data-bs-content="Stretching helps muscles stay flexible which allows you to move throughout larger ranges of motion.">
+                    <span><i class="bi bi-person-arms-up"></i></span>
+                    <span style="margin-left: 10px">Stretching</span>
+                </button>
+
+                <button class="btn btn-md fitness-btn d-block mb-4" data-bs-container="body" data-bs-toggle="popover"
+                    data-bs-placement="right" title="Recovery"
+                    data-bs-content="Recovery days and good sleep quality sleep is essential for repairing muscle tissues.">
+                    <span><i class="bi bi-moon-stars-fill"></i></span>
+                    <span style="margin-left: 10px">Recovery</span>
+                </button>
+            </div>
+
+            <div class="col-sm-10 col-md-4 carousel-area bg-body bg-gradient">
+                <div id="course_carousel" class="carousel carousel-light" data-bs-ride="carousel"
+                    data-bs-interval="2000">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#course_carousel" data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#course_carousel" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#course_carousel" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                        <button type="button" data-bs-target="#course_carousel" data-bs-slide-to="3"
+                            aria-label="Slide 4"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="./images/stretching.jpg" class="d-block w-100" alt="Stretching" />
+                            <div class="carousel-caption">
+                                <h3>Stretching</h3>
+                                <p>Improve flexibility and prepare your muscles for movement.</p>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="./images/running.jpg" class="d-block w-100" alt="Running" />
+                            <div class="carousel-caption">
+                                <h3>Running</h3>
+                                <p>Build your endurance and heart's health with cardio.</p>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="./images/group-workout.jpg" class="d-block w-100" alt="Group Workout" />
+                            <div class="carousel-caption">
+                                <h3>Group Workout</h3>
+                                <p>Stay motivated by exercising with others and hold each other accountable.</p>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="./images/dumbell.jpg" class="d-block w-100" alt="Weight Training" />
+                            <div class="carousel-caption">
+                                <h3>Weight Training</h3>
+                                <p>Develop stength and muscle growth with resistance exercise.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#course_carousel"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+
+                    <button class="carousel-control-next" type="button" data-bs-target="#course_carousel"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+
+                <div class="tooltip-area mb-4">
+                    <span data-bs-toggle="tooltip" data-bs-placement="top" title="Stay Hydrated">
+                        <img src="./images/hydrated.jpeg" alt="Hydration" class="hydration-img" />
+                    </span>
+                </div>
+
+                <form>
+                    <label for="email" class="form-label">Join Our Fitness Newsletter!</label>
+                    <div class="mb-4 input-group">
+                        <span class="input-group-text">
+                            <i class="bi bi-envelope-fill"></i>
+                        </span>
+                        <input type="email" class="form-control" id="email" placeholder="johndoe@gmail.com" />
+                        <span class="input-group-text text-muted" data-bs-toggle="tooltip" data-bs-placement="top"
+                            title="Enter your E-Mail here">
+                            <i class="bi bi-question-circle"></i>
+                        </span>
+                    </div>
+                    <button type="submit" class="btn energy-btn text-white">Submit</button>
+                </form>
+
+                <section class="mt-4">
+                    <h4 class="mb-3">Weekly Fitness Progress</h4>
+                
+                    <p class="mb-1">Cardio Goal</p>
+                    <div class="progress mb-3">
+                        <div class="progress-bar" role="progressbar" style="width: 75%;" aria-valuenow="75" aria-valuemin="0"
+                            aria-valuemax="100">
+                            75%
+                        </div>
+                    </div>
+                
+                    <p class="mb-1">Strength Goal</p>
+                    <div class="progress mb-3">
+                        <div class="progress-bar bg-success" role="progressbar" style="width: 60%;" aria-valuenow="60" aria-valuemin="0"
+                            aria-valuemax="100">
+                            60%
+                        </div>
+                    </div>
+                
+                    <p class="mb-1">Water Intake Goal</p>
+                    <div class="progress mb-3">
+                        <div class="progress-bar bg-info" role="progressbar" style="width: 90%;" aria-valuenow="90" aria-valuemin="0"
+                            aria-valuemax="100">
+                            90%
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="col-sm-12 col-lg-4 accordion-area bg-light">
+                <div class="accordion" id="accordionFitness">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingOne">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                Warm-Up Stretch
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+                            data-bs-parent="#accordionRecipes">
+                            <div class="accordion-body">
+                                Start with light walking, arm circles, and dynamic stretches to prepare your body before exercise.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingTwo">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                Strength Training Basics
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                            data-bs-parent="#accordionRecipes">
+                            <div class="accordion-body">
+                                Focus on proper form, controlled movement, and gradual progress when lifting weights or using
+                                resistance.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingThree">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                Cardio Tips
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                            data-bs-parent="#accordionRecipes">
+                            <div class="accordion-body">
+                                Walking, jogging, cycling, or group exercise classes can improve endurance and support heart health.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingFour">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                Recovery and Rest
+                            </button>
+                        </h2>
+                        <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+                            data-bs-parent="#accordionRecipes">
+                            <div class="accordion-body">
+                                Recovery includes hydration, stretching, sleep, and rest days to help muscles rebuild and prevent
+                                burnout.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal fade" id="reflectionsModal" tabindex="-1" aria-labelledby="reflectionsModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="reflectionsModalLabel">Fitness App Info</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Think about your exercise habits, hydration, rest, and overall consistency during the week.</p>
+                    <p>Small improvements in movement and recovery can make a big difference over time.</p>
+                    <p>Enter your e-mail to receive weekly fitness inspiration and workout reminders.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        Close
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

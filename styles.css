@@ -1,0 +1,88 @@
+.site-header {
+    background: linear-gradient(90deg, #1d9641, #1adb67);
+    color: white;
+}
+
+.button-container .btn {
+    width: 150px;
+    max-width: 100%;
+}
+
+.carousel-area img {
+    max-height: 360px;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 8px;
+    padding: 0.5rem 0.75rem;
+}
+
+.btn.fitness-btn {
+    background-color: #1d9641;
+    color: white;
+    border: none;
+}
+
+.btn.fitness-btn:hover {
+    background-color: #1adb67;
+    color: white;
+}
+
+.btn.energy-btn {
+    background-color: #fa8314;
+    border: none;
+}
+
+.btn.energy-btn:hover {
+    background-color: #f59b47;
+    color: white;
+}
+
+.hydration-img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-top: 12px;
+}
+
+.accordion-area {
+    padding: 1rem;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: greenyellow;
+    color: #0b802e;
+    font-weight: bolder;
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 0.25rem rgba(29, 150, 65, 0.2);
+    border-color: #099633;
+}
+
+form {
+    max-width: 420px;
+}
+
+.progress {
+    height: 24px;
+}
+
+.progress-bar {
+    font-weight: 600;
+}
+
+@media (max-width: 767.98px) {
+    .carousel-area img {
+        max-height: 250px;
+    }
+
+    .button-container,
+    .carousel-area,
+    .accordion-area {
+        margin-bottom: 1.5rem;
+    }
+}
